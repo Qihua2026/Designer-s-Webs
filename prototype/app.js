@@ -1,3 +1,20 @@
+const themeButton=document.querySelector('.theme-toggle');
+function applyTheme(theme){
+  const dark=theme==='dark';
+  document.documentElement.dataset.theme=dark?'dark':'light';
+  document.querySelector('meta[name="theme-color"]').content=dark?'#191c19':'#f7f7f2';
+  themeButton.setAttribute('aria-pressed',String(dark));
+  themeButton.title=dark?'Switch to light theme':'Switch to dark theme';
+}
+applyTheme(document.documentElement.dataset.theme);
+themeButton.addEventListener('click',()=>{
+  const theme=document.documentElement.dataset.theme==='dark'?'light':'dark';
+  applyTheme(theme);
+  try{localStorage.setItem('design-atlas-theme',theme)}catch{}
+});
+window.addEventListener('storage',event=>{
+  if(event.key==='design-atlas-theme'||event.key===null)applyTheme(event.newValue==='dark'?'dark':'light');
+});
 const STORAGE_KEY='design-atlas-saved';
 const onlySaved=document.body.dataset.page==='favorites';
 const validSaved=value=>new Set(Array.isArray(value)?value.filter(id=>sites.some(s=>s.id===id)):[]);
@@ -15,7 +32,7 @@ if(location.protocol==='file:'){
 }
 let category='ALL';const $=s=>document.querySelector(s);let toastTimer;
 function notify(message){$('#toast').textContent=message;$('#toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').classList.remove('show'),2200)}
-function render(){const term=$('#search').value.trim().toLowerCase();const filtered=sites.filter(s=>(category==='ALL'||s.category===category)&&(!onlySaved||saved.has(s.id))&&[s.name,s.category,s.contentType,s.description].join(' ').toLowerCase().includes(term));$('#collection').innerHTML=filtered.map(s=>`<article class="site"><${s.url?'a':'div'} class="site-art ${s.art}" ${s.url?`href="${s.url}" target="_blank" rel="noopener noreferrer" aria-label="Visit ${s.name} (opens in a new tab)"`:`role="img" aria-label="${s.name} cover artwork; link unverified"`}><span class="art-title" aria-hidden="true">${s.title}</span><span class="art-label">${s.label}</span></${s.url?'a':'div'}><div class="site-info"><div><h3>${s.url?`<a href="${s.url}" target="_blank" rel="noopener noreferrer">${s.name} ↗</a>`:s.name}</h3><p>${s.description}</p><div class="site-meta"><span>${s.category}</span><span>·</span><span>${s.contentType}</span>${s.url?'':'<span class="link-pending">· Link unverified</span>'}</div></div><button class="save" data-id="${s.id}" aria-label="${saved.has(s.id)?'Unsave':'Save'} ${s.name}" aria-pressed="${saved.has(s.id)}"><svg class="save-icon" width="12" height="12" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 2.78 5.63 6.22.91-4.5 4.39 1.06 6.2L12 17.2l-5.56 2.93 1.06-6.2L3 9.54l6.22-.91L12 3Z"/></svg></button></div></article>`).join('');$('#result-count').textContent=`${filtered.length} ${filtered.length===1?'site':'sites'}`;$('#saved-count').textContent=saved.size;$('#empty').hidden=filtered.length>0;$('#empty h3').textContent=onlySaved?(saved.size?'No saved sites found':'No saved sites yet'):'No sites found';
+function render(){const term=$('#search').value.trim().toLowerCase();const filtered=sites.filter(s=>(category==='ALL'||s.category===category)&&(!onlySaved||saved.has(s.id))&&[s.name,s.category,s.contentType,s.description].join(' ').toLowerCase().includes(term));$('#collection').innerHTML=filtered.map(s=>`<article class="site">${s.paid?`<span class="paid-tag" title="${s.pricingNote}" aria-label="Paid plan available">Paid</span>`:''}<${s.url?'a':'div'} class="site-art logo-cover ${s.art}" ${s.url?`href="${s.url}" target="_blank" rel="noopener noreferrer" aria-label="Visit ${s.name} (opens in a new tab)"`:`role="img" aria-label="${s.name} cover artwork; link unverified"`}>${s.logo?`<span class="site-logo-frame"><img class="site-logo" src="${s.logo}" alt="" width="96" height="96" loading="lazy"></span>`:`<span class="logo-placeholder" aria-hidden="true">${s.name}</span>`}<span class="cover-name">${s.name}</span></${s.url?'a':'div'}><div class="site-info"><div>${s.description?`<p>${s.description}</p>`:''}<div class="site-meta"><span class="category-tag">${s.category}</span><span class="category-tag">${s.contentType}</span>${s.url?'':'<span class="link-pending">Link unverified</span>'}</div></div><button class="save" data-id="${s.id}" aria-label="${saved.has(s.id)?'Unsave':'Save'} ${s.name}" aria-pressed="${saved.has(s.id)}"><svg class="save-icon" width="12" height="12" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.46 3.9Q12 2.8 12.54 3.9L14.5 7.87Q14.78 8.43 15.4 8.52L19.78 9.16Q21 9.34 20.12 10.2L16.95 13.29Q16.5 13.73 16.61 14.35L17.36 18.71Q17.57 19.93 16.48 19.35L12.56 17.29Q12 17 11.44 17.29L7.52 19.35Q6.43 19.93 6.64 18.71L7.39 14.35Q7.5 13.73 7.05 13.29L3.88 10.2Q3 9.34 4.22 9.16L8.6 8.52Q9.22 8.43 9.5 7.87Z"/></svg></button></div></article>`).join('');$('#result-count').textContent=`${filtered.length} ${filtered.length===1?'site':'sites'}`;$('#saved-count').textContent=saved.size;$('#empty').hidden=filtered.length>0;$('#empty h3').textContent=onlySaved?(saved.size?'No saved sites found':'No saved sites yet'):'No sites found';
 $('#empty p').textContent=onlySaved?(saved.size?'Try another word, or clear search to see your saved sites.':'Tap a star. Keep a little inspiration for later.'):'Try another word, or clear filters to see all sites.';
 const clear=$('#clear');if(clear)clear.hidden=!term&&category==='ALL';
 if(onlySaved){$('#reset').hidden=!term;clear.textContent='Clear search';}

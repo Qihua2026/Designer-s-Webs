@@ -81,3 +81,107 @@ DesEngs Minimum 已核对官方目录，独立于 Inspiration 栏目。Gooey 存
 | Design Spells | MOTION | Desktop interactions / UI details | [Desktop 筛选页](https://designspells.com/?tag=desktop) |
 
 Eleken 展示 SaaS 产品的 UI/UX 设计案例；Design Spells 收集交互与界面细节，所选入口为 Desktop。按内容分别归入页面灵感与交互动效。两张封面沿用原创 HTML/CSS 字体与色块示意，并非网站截图。
+
+## Paid plan labels · checked 2026-12-07
+
+Paid includes optional premium plans for the listed resource. Absence of a label does not guarantee free access. Sponsorships, donations, and unrelated agency services are excluded.
+
+- posts: Free browsing; Pro unlocks premium features. https://posts.design/categories/launch
+- refero: Pro subscription unlocks full access and MCP. https://refero.design/mcp
+- rebrand: Free access available; Pro unlocks premium features. https://www.rebrand.gallery/pricing
+- deck-gallery: Free previews available; Pro unlocks full decks. https://www.deck.gallery/pricing/
+- openprocessing: Free public sketches; Plus unlocks private sketches and premium features. https://openprocessing.org/membership/
+
+## Official descriptions · verified 2026-12-07
+
+Verbatim official headings, taglines, page titles, or short excerpts; line breaks normalized. No editorial rewrites. Unverified URLs have no description.
+
+| Site ID | Official text | Source | Location |
+|---|---|---|---|
+| posts | Posts, headers, OG images and more - updated daily. | [https://posts.design/](https://posts.design/) | Homepage subtitle |
+| logo | Logo inspiration — 1,600+ curated logos, wordmarks, symbols & animated logos | [https://logosystem.co/](https://logosystem.co/) | Homepage heading |
+| recent | The best design inspiration on the Internet. | [https://recent.design/](https://recent.design/) | Homepage introduction |
+| loadmore | Design inspiration for alternative mobile websites. | [https://loadmo.re/](https://loadmo.re/) | Homepage slogan |
+| visual | Branding, Editorial and Graphic Design | [https://visualjournal.it/](https://visualjournal.it/) | Page title |
+| desengs | The Daily Web Design Inspiration. | [https://desengs.com/inspiration/](https://desengs.com/inspiration/) | Homepage heading |
+| rebrand | The best rebrands & brand identity inspiration | [https://www.rebrand.gallery/](https://www.rebrand.gallery/) | Homepage heading |
+| p5 | p5.js is a friendly tool for learning to code and make art. | [https://p5js.org/](https://p5js.org/) | Opening sentence |
+| refero | UI/UX Design Inspiration for Your Next Project | [https://refero.design/](https://refero.design/) | Page title |
+| agent-spec | The complete format specification for Agent Skills. | [https://agentskills.io/specification](https://agentskills.io/specification) | Page introduction |
+| anthropic-skills | Public repository for Agent Skills | [https://github.com/anthropics/skills](https://github.com/anthropics/skills) | Repository About |
+| brand-guidelines | Handpicked brand guides for designers | [https://www.brandguidelines.net/](https://www.brandguidelines.net/) | Homepage heading |
+| threejs | JavaScript 3D Library | [https://threejs.org/](https://threejs.org/) | Page title |
+| copilot-skills | Self-contained agent skills that bundle instructions and resources — contributed and curated by the community to extend GitHub Copilot. | [https://awesome-copilot.github.com/skills/](https://awesome-copilot.github.com/skills/) | Page introduction |
+| deck-gallery | Beautifully designed decks, curated | [https://www.deck.gallery/](https://www.deck.gallery/) | Homepage slogan |
+| open-motion | — | Unverified | Official URL unverified; no description shown |
+| inspora | Inspora is a curated archive of recent visual design inspiration and creative work. | [https://www.inspora.design/](https://www.inspora.design/) | Homepage heading |
+| openprocessing | Coding is Beautiful | [https://openprocessing.org/](https://openprocessing.org/) | Homepage slogan |
+| vibe-prompts | UI Prompt Library for Vibe Coders | [https://vibeprompts.dev/](https://vibeprompts.dev/) | Homepage heading |
+| desengs-minimum | The Directory of Super Minimal Websites. | [https://desengs.com/minimum/](https://desengs.com/minimum/) | Homepage heading |
+| gooey | — | Unverified | Official URL unverified; no description shown |
+| eleken | UX case studies for every SaaS niche | [https://www.eleken.co/cases](https://www.eleken.co/cases) | Page heading |
+| design-spells | Design details that feel like magic. | [https://designspells.com/](https://designspells.com/) | Homepage heading |
+
+## Mobbin · added 2026-12-07
+
+- Destination: https://mobbin.com/discover/sites/latest
+- Official introduction: “The design reference library for apps and sites.” — https://mobbin.com/
+- Optional paid plans and limited free access: https://mobbin.com/pricing
+- Brand icon: https://mobbin.com/mobbin-marketing-pages/images/favicon.svg
+
+## Siteinspire · added 2026-12-07
+
+- URL and official heading: https://www.siteinspire.com/ — “A showcase of the web’s finest design + talent”
+- Cached site favicon: https://www.google.com/s2/favicons?domain=www.siteinspire.com&sz=128 (direct site request returned 429).
+- No paid access plan confirmed; no Paid badge applied. Sponsorship is not paid access.
+
+## Eleken Blog · added 2026-12-07
+
+- URL: https://www.eleken.co/blog/main
+- Official subtitle: “Resources to help you design, fix or scale your product”
+- Reuses the official Eleken brand icon.
+- Blog content is publicly accessible; agency service pricing does not trigger a Paid badge.
+- Listed independently from Eleken case studies, under BLOG.
+
+## Wix Studio · added 2026-12-07
+
+- URL and official introduction: https://www.wix.com/studio — “The website building platform for designers, developers, and marketers.”
+- Paid plans: https://www.wix.com/studio/plans
+- Icon source: https://static.wixstatic.com/shapes/0d6674_28f5671807e54a04ad12ab65fc34c42e.svg
+- Category: TOOLS; Website builder / No-code.
+
+## SaaS Landing Page · added 2026-12-07
+
+- Official URL and heading: https://saaslandingpage.com/ — “The home of SaaS landing pages”
+- Icon: https://www.google.com/s2/favicons?domain=saaslandingpage.com&sz=128
+- Public inspiration gallery; no paid access plan confirmed. Template marketplace and sponsorships do not trigger a Paid badge.
+
+## StyleSkills · added 2026-12-07
+
+- Official URL and heading: https://styleskills.dev/ — “Build better-looking websites with AI.”
+- 18 free styles; full catalog listed as a one-time paid purchase. Purchases temporarily paused at verification. Paid badge includes this status in its tooltip.
+- Icon: https://www.google.com/s2/favicons?domain=styleskills.dev&sz=128
+
+## PERSONAL additions · verified 2026-12-07
+
+Official role, title, or short introduction excerpt; no paid access badge for these public portfolios.
+
+- Gavin Nelson: https://nelson.co/ — “Designer”
+- Linus Lehbrink: https://linus.systems/ — “I design and build software, taking ideas through to polished products.”
+- Tikhon Belousko: https://www.tikhon.io/ — “Designer & Engineer”
+- Adam Whitcroft: https://adamwhitcroft.com/ — “I make iOS and macOS app icons for folks building fun software - myself included.”
+- Nick Jones: https://www.narrowdesign.com/ — “Design Prototype Code”
+
+## STUDIO additions · verified 2026-12-07
+
+Official homepage headings, introductions, or page titles. Public portfolio access does not receive a Paid badge for commissioned services.
+
+- Koto: https://koto.com/ — “We make ambitious ideas for ambitious brands.”
+- Ragged Edge: https://raggededge.com/ — “Never be the same again”
+- Pentagram: https://www.pentagram.com/ — “We design everything for everyone”
+- MOUTHWASH Studio: https://mouthwash.studio/ — “A Holistic Approach”
+- WØRKS: https://works.studio/ — “A CREATIVE STUDIO in PURSUIT of CULTURAL ADVANCEMENT”
+- Instrument: https://www.instrument.com/ — “We’re a digital-first design agency where creativity meets technology.”
+- 14islands: https://www.14islands.com/ — “We harness design, engineering, and AI to craft digital brands that stand out and deliver results.”
+- Active Theory: https://activetheory.net/ — “Creative Digital Experiences”
+- Resn: https://resn.co.nz/ — “Creative Digital Agency | Ideation, Design, and Development”
