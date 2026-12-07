@@ -1,0 +1,250 @@
+[
+  {
+    "id": "posts",
+    "file": "prototype/site-logos/posts.svg",
+    "source": "https://posts.design/site/logo-mark-square.svg",
+    "bytes": 3582
+  },
+  {
+    "id": "logo",
+    "file": "prototype/site-logos/logo.png",
+    "source": "https://logosystem.co/apple-icon.png",
+    "bytes": 9822
+  },
+  {
+    "id": "recent",
+    "file": "prototype/site-logos/recent.svg",
+    "source": "https://recent.design/favicon.svg",
+    "bytes": 259
+  },
+  {
+    "id": "loadmore",
+    "file": "prototype/site-logos/loadmore.png",
+    "source": "https://loadmo.re/assets/favicon/android-chrome-192x192.png",
+    "bytes": 13308
+  },
+  {
+    "id": "visual",
+    "file": "prototype/site-logos/visual.svg",
+    "source": "https://visualjournal.it/assets/favicons/safari-pinned-tab.svg",
+    "bytes": 2405
+  },
+  {
+    "id": "desengs",
+    "file": "prototype/site-logos/desengs.svg",
+    "source": "https://desengs.com/favicon.svg",
+    "bytes": 3511
+  },
+  {
+    "id": "rebrand",
+    "file": "prototype/site-logos/rebrand.png",
+    "source": "https://www.rebrand.gallery/apple-icon.png",
+    "bytes": 5981
+  },
+  {
+    "id": "p5",
+    "file": "prototype/site-logos/p5.png",
+    "source": "https://p5js.org/favicon.ico?",
+    "bytes": 560
+  },
+  {
+    "id": "refero",
+    "file": "prototype/site-logos/refero.png",
+    "source": "https://refero.design/apple-icon-57x57.png",
+    "bytes": 2092
+  },
+  {
+    "id": "agent-spec",
+    "file": "prototype/site-logos/agent-spec.png",
+    "source": "https://agentskills.io/mintlify-assets/_mintlify/favicons/agent-skills/YI_e806pMNwgtBx4/_generated/favicon/apple-touch-icon.png",
+    "bytes": 1537
+  },
+  {
+    "id": "anthropic-skills",
+    "file": "prototype/site-logos/anthropic-skills.png",
+    "source": "https://www.google.com/s2/favicons?domain=anthropic.com&sz=128",
+    "bytes": 1215
+  },
+  {
+    "id": "brand-guidelines",
+    "file": "prototype/site-logos/brand-guidelines.png",
+    "source": "https://framerusercontent.com/images/f4xMOyU2UefHMWppK1tYDOPRYA.png",
+    "bytes": 380
+  },
+  {
+    "id": "threejs",
+    "file": "prototype/site-logos/threejs.ico",
+    "source": "https://threejs.org/files/favicon_white.ico",
+    "bytes": 16958
+  },
+  {
+    "id": "copilot-skills",
+    "file": "prototype/site-logos/copilot-skills.svg",
+    "source": "https://awesome-copilot.github.com/images/favicon.svg",
+    "bytes": 3360
+  },
+  {
+    "id": "deck-gallery",
+    "file": "prototype/site-logos/deck-gallery.png",
+    "source": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fdeck.gallery%2F&sz=128",
+    "bytes": 1873
+  },
+  {
+    "id": "open-motion",
+    "error": "URL unverified"
+  },
+  {
+    "id": "inspora",
+    "file": "prototype/site-logos/inspora.png",
+    "source": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fwww.inspora.design%2F&sz=128",
+    "bytes": 2479
+  },
+  {
+    "id": "openprocessing",
+    "file": "prototype/site-logos/openprocessing.png",
+    "source": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fopenprocessing.org%2F&sz=128",
+    "bytes": 1834
+  },
+  {
+    "id": "vibe-prompts",
+    "file": "prototype/site-logos/vibe-prompts.png",
+    "source": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fvibeprompts.dev%2F&sz=128",
+    "bytes": 806
+  },
+  {
+    "id": "desengs-minimum",
+    "file": "prototype/site-logos/desengs-minimum.svg",
+    "source": "https://desengs.com/favicon.svg",
+    "bytes": 3511
+  },
+  {
+    "id": "gooey",
+    "error": "URL unverified"
+  },
+  {
+    "id": "eleken",
+    "file": "prototype/site-logos/eleken.png",
+    "source": "https://cdn.prod.website-files.com/5e8b3356a5a8f5321855bbe7/5f57734d2a640600bb91c08f_webclip.png",
+    "bytes": 4826
+  },
+  {
+    "id": "design-spells",
+    "file": "prototype/site-logos/design-spells.png",
+    "source": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fdesignspells.com%2F%3Ftag%3Ddesktop&sz=128",
+    "bytes": 1406
+  },
+  {
+    "id": "mobbin",
+    "file": "prototype/site-logos/mobbin.svg",
+    "source": "https://mobbin.com/mobbin-marketing-pages/images/favicon.svg",
+    "bytes": 368
+  },
+  {
+    "id": "siteinspire",
+    "file": "prototype/site-logos/siteinspire.png",
+    "source": "https://www.google.com/s2/favicons?domain=www.siteinspire.com&sz=128",
+    "bytes": 780
+  },
+  {
+    "id": "wix-studio",
+    "file": "prototype/site-logos/wix-studio.svg",
+    "source": "https://static.wixstatic.com/shapes/0d6674_28f5671807e54a04ad12ab65fc34c42e.svg",
+    "bytes": 1064
+  },
+  {
+    "id": "saas-landing-page",
+    "file": "prototype/site-logos/saas-landing-page.png",
+    "source": "https://www.google.com/s2/favicons?domain=saaslandingpage.com&sz=128",
+    "bytes": 951
+  },
+  {
+    "id": "styleskills",
+    "file": "prototype/site-logos/styleskills.png",
+    "source": "https://www.google.com/s2/favicons?domain=styleskills.dev&sz=128",
+    "bytes": 1022
+  },
+  {
+    "id": "gavin-nelson",
+    "file": "prototype/site-logos/gavin-nelson.png",
+    "source": "https://www.google.com/s2/favicons?domain=nelson.co&sz=128",
+    "bytes": 1351
+  },
+  {
+    "id": "linus-lehbrink",
+    "file": "prototype/site-logos/linus-lehbrink.jpg",
+    "source": "https://www.google.com/s2/favicons?domain=linus.systems&sz=128",
+    "bytes": 2269
+  },
+  {
+    "id": "tikhon-belousko",
+    "file": "prototype/site-logos/tikhon-belousko.svg",
+    "source": "https://www.tikhon.io/favicon.svg",
+    "bytes": 1182
+  },
+  {
+    "id": "adam-whitcroft",
+    "file": "prototype/site-logos/adam-whitcroft.png",
+    "source": "https://www.google.com/s2/favicons?domain=adamwhitcroft.com&sz=128",
+    "bytes": 846
+  },
+  {
+    "id": "nick-jones",
+    "file": "prototype/site-logos/nick-jones.png",
+    "source": "https://www.narrowdesign.com/favicon-32x32.png",
+    "bytes": 647
+  },
+  {
+    "id": "koto",
+    "file": "prototype/site-logos/koto.svg",
+    "source": "https://koto.com/icon.svg?d8f470aa67c7ab93",
+    "bytes": 1881
+  },
+  {
+    "id": "ragged-edge",
+    "file": "prototype/site-logos/ragged-edge.png",
+    "source": "https://www.google.com/s2/favicons?domain=raggededge.com&sz=128",
+    "bytes": 796
+  },
+  {
+    "id": "pentagram",
+    "file": "prototype/site-logos/pentagram.svg",
+    "source": "https://www.pentagram.com/images/favicon.svg",
+    "bytes": 707
+  },
+  {
+    "id": "mouthwash",
+    "file": "prototype/site-logos/mouthwash.png",
+    "source": "https://cdn.sanity.io/images/ew1yzffi/production/ebaf3c1946349c2398cb183e6f9689c4373ad886-1024x1024.png?w=180&auto=format",
+    "bytes": 4897
+  },
+  {
+    "id": "works",
+    "file": "prototype/site-logos/works.png",
+    "source": "https://www.google.com/s2/favicons?domain=works.studio&sz=128",
+    "bytes": 760
+  },
+  {
+    "id": "instrument",
+    "file": "prototype/site-logos/instrument.svg",
+    "source": "https://www.instrument.com/favicon.svg?v=2023",
+    "bytes": 4409
+  },
+  {
+    "id": "14islands",
+    "file": "prototype/site-logos/14islands.png",
+    "source": "https://www.google.com/s2/favicons?domain=www.14islands.com&sz=128",
+    "bytes": 787
+  },
+  {
+    "id": "active-theory",
+    "file": "prototype/site-logos/active-theory.png",
+    "source": "https://activetheory.net/assets/meta/apple-touch-icon.png",
+    "bytes": 4302
+  },
+  {
+    "id": "resn",
+    "file": "prototype/site-logos/resn.png",
+    "source": "https://www.google.com/s2/favicons?domain=resn.co.nz&sz=128",
+    "bytes": 363
+  }
+]

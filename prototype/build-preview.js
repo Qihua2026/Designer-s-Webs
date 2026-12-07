@@ -3,7 +3,14 @@ const path = require('node:path');
 
 const root = __dirname;
 const css = fs.readFileSync(path.join(root, 'styles.css'), 'utf8');
-const data = fs.readFileSync(path.join(root, 'site-data.js'), 'utf8');
+let data = fs.readFileSync(path.join(root, 'site-data.js'), 'utf8');
+for (const file of fs.readdirSync(path.join(root, 'site-logos'))) {
+  const ext = path.extname(file).slice(1);
+  const mime = { svg: 'image/svg+xml', png: 'image/png', ico: 'image/x-icon', webp: 'image/webp', jpg: 'image/jpeg' }[ext];
+  if (!mime) continue;
+  const encoded = fs.readFileSync(path.join(root, 'site-logos', file)).toString('base64');
+  data = data.replaceAll(`site-logos/${file}`, `data:${mime};base64,${encoded}`);
+}
 const app = fs.readFileSync(path.join(root, 'app.js'), 'utf8');
 
 for (const [source, target] of [

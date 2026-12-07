@@ -19,6 +19,8 @@ for (const asset of assets) {
   fs.copyFileSync(path.join(root, asset), path.join(out, asset));
 }
 
+fs.cpSync(path.join(root, 'site-logos'), path.join(out, 'site-logos'), { recursive: true });
+
 for (const page of ['index.html', 'favorites.html']) {
   let html = fs.readFileSync(path.join(root, page), 'utf8');
 
